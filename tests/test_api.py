@@ -208,3 +208,25 @@ def test_cors_header_allowed_origin(client: TestClient) -> None:
     )
     assert res.status_code == 200
     assert res.headers.get("access-control-allow-origin") == "http://localhost:5173"
+
+
+def test_cors_allows_vercel_and_blocks_unknown(client: TestClient) -> None:
+    ok = client.options(
+        "/predict",
+        headers={
+            "Origin": "https://floodguard-frontend.vercel.app",
+            "Access-Control-Request-Method": "POST",
+        },
+    )
+    assert ok.status_code == 200
+    assert ok.headers.get("access-control-allow-origin") == "https://floodguard-frontend.vercel.app"
+
+    blocked = client.options(
+        "/predict",
+        headers={
+            "Origin": "https://evil-site.example.com",
+            "Access-Control-Request-Method": "POST",
+        },
+    )
+    assert blocked.status_code == 400
+    assert blocked.headers.get("access-control-allow-origin") is None

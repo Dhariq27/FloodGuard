@@ -40,7 +40,17 @@ def _parse_cors_origins() -> List[str]:
         "FLOODGUARD_CORS_ORIGINS",
         "http://localhost:3000,http://localhost:5173,http://127.0.0.1:5173",
     )
-    return [o.strip() for o in raw.split(",") if o.strip()]
+    return [o.strip().rstrip("/") for o in raw.split(",") if o.strip()]
+
+
+def _get_cors_origin_regex() -> Optional[str]:
+    # Allow deployed Vercel production & preview origins by default.
+    # Override with an explicit regex or empty string via FLOODGUARD_CORS_ORIGIN_REGEX.
+    val = os.environ.get(
+        "FLOODGUARD_CORS_ORIGIN_REGEX",
+        r"^https://[a-zA-Z0-9-]+\.vercel\.app$",
+    ).strip()
+    return val or None
 
 
 @asynccontextmanager
@@ -69,6 +79,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=_parse_cors_origins(),
+    allow_origin_regex=_get_cors_origin_regex(),
     allow_credentials=False,
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["Content-Type", "Accept"],

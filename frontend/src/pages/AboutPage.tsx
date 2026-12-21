@@ -47,7 +47,7 @@ export const AboutPage: React.FC = () => {
             <span>FastAPI Backend Integration</span>
           </div>
           <ul className="text-xs text-[#486581] space-y-1.5 list-disc list-inside">
-            <li>Base URL: <code>{API_BASE_URL}</code></li>
+            <li>Base URL: <code>{API_BASE_URL || '(not configured — set VITE_API_URL)'}</code></li>
             <li><code>GET /</code> — API metadata &amp; prototype notice</li>
             <li><code>GET /health</code> — Live model &amp; reference-layer readiness</li>
             <li><code>POST /predict</code> — Derives exact 7 spatial features server-side from lat/lon + applies separate rainfall rules</li>
