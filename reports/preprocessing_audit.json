@@ -1,0 +1,134 @@
+{
+  "hotspots_2015": {
+    "input_counts": {
+      "gcc_2015": 327,
+      "kancheepuram_2015": 139,
+      "tiruvallur_2015": 200
+    },
+    "excluded_tiruvallur_count": 8,
+    "excluded_tiruvallur_breakdown": {
+      "geocoding_error_outside_region": 4,
+      "outside_metro_bbox_western_tiruvallur_pallipet": 4
+    },
+    "harmonized_total_rows": 658,
+    "exact_source_name_coord_duplicates": 0,
+    "rows_in_collapsed_centroids": 56,
+    "unique_collapsed_centroid_locations": 19,
+    "rows_with_conflicting_3class_at_same_coord": 24,
+    "unique_conflicting_coord_locations": 6,
+    "missing_values": {
+      "record_id": 0,
+      "source_dataset": 0,
+      "event_year": 0,
+      "admin_area": 0,
+      "sub_area": 0,
+      "location_name": 0,
+      "latitude": 0,
+      "longitude": 0,
+      "vuln_raw": 0,
+      "is_gcc_core": 0,
+      "vuln_4class": 0,
+      "vuln_3class": 0,
+      "vuln_binary": 115,
+      "coord_cluster_size": 0,
+      "unique_3class_at_coord": 0,
+      "has_conflicting_3class_at_coord": 0,
+      "is_collapsed_centroid": 0,
+      "is_clean_nonconflicting_coord": 0
+    },
+    "class_distribution_4class": {
+      "Low": 273,
+      "High": 186,
+      "Medium": 115,
+      "Very High": 84
+    },
+    "class_distribution_3class": {
+      "Low": 273,
+      "High": 270,
+      "Medium": 115
+    },
+    "class_distribution_binary_excl_medium": {
+      "Low": 273,
+      "High": 270
+    },
+    "crosstab_source_vs_3class": {
+      "High": {
+        "hotspots_gcc_2015": 124,
+        "hotspots_kancheepuram_2015": 56,
+        "hotspots_tiruvallur_2015": 90
+      },
+      "Low": {
+        "hotspots_gcc_2015": 202,
+        "hotspots_kancheepuram_2015": 29,
+        "hotspots_tiruvallur_2015": 42
+      },
+      "Medium": {
+        "hotspots_gcc_2015": 1,
+        "hotspots_kancheepuram_2015": 54,
+        "hotspots_tiruvallur_2015": 60
+      }
+    },
+    "crosstab_source_vs_4class": {
+      "High": {
+        "hotspots_gcc_2015": 86,
+        "hotspots_kancheepuram_2015": 28,
+        "hotspots_tiruvallur_2015": 72
+      },
+      "Low": {
+        "hotspots_gcc_2015": 202,
+        "hotspots_kancheepuram_2015": 29,
+        "hotspots_tiruvallur_2015": 42
+      },
+      "Medium": {
+        "hotspots_gcc_2015": 1,
+        "hotspots_kancheepuram_2015": 54,
+        "hotspots_tiruvallur_2015": 60
+      },
+      "Very High": {
+        "hotspots_gcc_2015": 38,
+        "hotspots_kancheepuram_2015": 28,
+        "hotspots_tiruvallur_2015": 18
+      }
+    }
+  },
+  "reference_layers": {
+    "hotspots_irs_2005_rows": 200,
+    "hotspots_irs_2005_missing_location_filled": 124,
+    "hotspots_gcc_nem2020_rows": 53,
+    "hotspots_gcc_nem2020_exact_dups": 0,
+    "nrsc_flood_extent_2015_rows": 4001,
+    "nrsc_flood_extent_2015_geometries_repaired": 0,
+    "irs_flood_extent_2005_rows": 235,
+    "irs_flood_extent_2005_geometries_repaired": 4
+  },
+  "rainfall_datasets": {
+    "gcc_rows_total": 34050,
+    "gcc_rows_valid_24h": 17208,
+    "gcc_null_24h_pct": 49.46,
+    "gcc_duplicates_dropped": 0,
+    "gcc_active_date_range": [
+      "2021-08-13",
+      "2023-12-12"
+    ],
+    "srg_rows_raw": 662904,
+    "srg_rows_after_dedup": 662897,
+    "srg_duplicate_station_days_resolved": 7,
+    "srg_negative_replaced_with_nan": 0,
+    "srg_date_range": [
+      "1975-12-31",
+      "2026-02-17"
+    ],
+    "power_rows_total": 1156,
+    "power_rows_valid_24h": 1156,
+    "power_date_range": [
+      "2020-11-01",
+      "2023-12-31"
+    ]
+  },
+  "excluded_raw_datasets": {
+    "hotspots_vellore_2015.parquet": "Outside Chennai metro area (Vellore/Nemili/Arakkonam).",
+    "reports_scrubbed.parquet": "161/170 Chennai rows are level=1 ('No water stagnation'), 165/170 in Nov 2025 alone, only 1 severe (level=6) report; 3 Bengaluru test points. Unusable as supervised flood target.",
+    "rainfall_statewise_daily_imd.csv": "State-level Tamil Nadu aggregate for Aug-Dec 2026 only; too coarse and no temporal overlap.",
+    "tn_rain_stations.csv/.parquet": "Identical single-day snapshot (2023-12-25), only 11 Chennai stations. Not a time series."
+  }
+}

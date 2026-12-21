@@ -1,0 +1,428 @@
+FloodGuard ML — Stage 3 Refinement Out-of-Fold Classification Reports
+========================================================================
+
+TASK: gcc_control_binary  |  FEATURES: Diag_V3_NoCoords
+------------------------------------------------------------------------
+
+Model: DummyBaseline
+              precision    recall  f1-score   support
+
+         Low       0.59      0.62      0.60       202
+        High       0.32      0.29      0.30       124
+
+    accuracy                           0.49       326
+   macro avg       0.45      0.45      0.45       326
+weighted avg       0.48      0.49      0.49       326
+
+
+Model: LogisticRegression
+              precision    recall  f1-score   support
+
+         Low       0.66      0.66      0.66       202
+        High       0.44      0.44      0.44       124
+
+    accuracy                           0.58       326
+   macro avg       0.55      0.55      0.55       326
+weighted avg       0.58      0.58      0.58       326
+
+
+Model: RandomForest
+              precision    recall  f1-score   support
+
+         Low       0.67      0.68      0.67       202
+        High       0.46      0.44      0.45       124
+
+    accuracy                           0.59       326
+   macro avg       0.56      0.56      0.56       326
+weighted avg       0.59      0.59      0.59       326
+
+
+Model: XGBoost
+              precision    recall  f1-score   support
+
+         Low       0.69      0.65      0.67       202
+        High       0.48      0.52      0.50       124
+
+    accuracy                           0.60       326
+   macro avg       0.59      0.59      0.59       326
+weighted avg       0.61      0.60      0.61       326
+
+TASK: gcc_control_binary  |  FEATURES: Refined_V1_Dedup
+------------------------------------------------------------------------
+
+Model: DummyBaseline
+              precision    recall  f1-score   support
+
+         Low       0.59      0.62      0.60       202
+        High       0.32      0.29      0.30       124
+
+    accuracy                           0.49       326
+   macro avg       0.45      0.45      0.45       326
+weighted avg       0.48      0.49      0.49       326
+
+
+Model: LogisticRegression
+              precision    recall  f1-score   support
+
+         Low       0.68      0.67      0.67       202
+        High       0.47      0.48      0.47       124
+
+    accuracy                           0.60       326
+   macro avg       0.57      0.57      0.57       326
+weighted avg       0.60      0.60      0.60       326
+
+
+Model: RandomForest
+              precision    recall  f1-score   support
+
+         Low       0.72      0.68      0.70       202
+        High       0.52      0.56      0.54       124
+
+    accuracy                           0.64       326
+   macro avg       0.62      0.62      0.62       326
+weighted avg       0.64      0.64      0.64       326
+
+
+Model: XGBoost
+              precision    recall  f1-score   support
+
+         Low       0.69      0.61      0.65       202
+        High       0.47      0.56      0.51       124
+
+    accuracy                           0.59       326
+   macro avg       0.58      0.58      0.58       326
+weighted avg       0.61      0.59      0.59       326
+
+TASK: gcc_control_binary  |  FEATURES: Refined_V2_LowConfound
+------------------------------------------------------------------------
+
+Model: DummyBaseline
+              precision    recall  f1-score   support
+
+         Low       0.59      0.62      0.60       202
+        High       0.32      0.29      0.30       124
+
+    accuracy                           0.49       326
+   macro avg       0.45      0.45      0.45       326
+weighted avg       0.48      0.49      0.49       326
+
+
+Model: LogisticRegression
+              precision    recall  f1-score   support
+
+         Low       0.65      0.62      0.63       202
+        High       0.42      0.45      0.44       124
+
+    accuracy                           0.56       326
+   macro avg       0.53      0.54      0.53       326
+weighted avg       0.56      0.56      0.56       326
+
+
+Model: RandomForest
+              precision    recall  f1-score   support
+
+         Low       0.75      0.68      0.71       202
+        High       0.55      0.63      0.58       124
+
+    accuracy                           0.66       326
+   macro avg       0.65      0.65      0.65       326
+weighted avg       0.67      0.66      0.66       326
+
+
+Model: XGBoost
+              precision    recall  f1-score   support
+
+         Low       0.71      0.62      0.66       202
+        High       0.49      0.60      0.54       124
+
+    accuracy                           0.61       326
+   macro avg       0.60      0.61      0.60       326
+weighted avg       0.63      0.61      0.62       326
+
+TASK: primary_binary  |  FEATURES: Diag_V3_NoCoords
+------------------------------------------------------------------------
+
+Model: DummyBaseline
+              precision    recall  f1-score   support
+
+         Low       0.53      0.53      0.53       270
+        High       0.51      0.51      0.51       260
+
+    accuracy                           0.52       530
+   macro avg       0.52      0.52      0.52       530
+weighted avg       0.52      0.52      0.52       530
+
+
+Model: LogisticRegression
+              precision    recall  f1-score   support
+
+         Low       0.57      0.72      0.63       270
+        High       0.60      0.43      0.50       260
+
+    accuracy                           0.58       530
+   macro avg       0.58      0.57      0.57       530
+weighted avg       0.58      0.58      0.57       530
+
+
+Model: RandomForest
+              precision    recall  f1-score   support
+
+         Low       0.59      0.49      0.53       270
+        High       0.55      0.65      0.59       260
+
+    accuracy                           0.57       530
+   macro avg       0.57      0.57      0.56       530
+weighted avg       0.57      0.57      0.56       530
+
+
+Model: XGBoost
+              precision    recall  f1-score   support
+
+         Low       0.58      0.50      0.54       270
+        High       0.55      0.63      0.59       260
+
+    accuracy                           0.56       530
+   macro avg       0.56      0.56      0.56       530
+weighted avg       0.56      0.56      0.56       530
+
+TASK: primary_binary  |  FEATURES: Refined_V1_Dedup
+------------------------------------------------------------------------
+
+Model: DummyBaseline
+              precision    recall  f1-score   support
+
+         Low       0.53      0.53      0.53       270
+        High       0.51      0.51      0.51       260
+
+    accuracy                           0.52       530
+   macro avg       0.52      0.52      0.52       530
+weighted avg       0.52      0.52      0.52       530
+
+
+Model: LogisticRegression
+              precision    recall  f1-score   support
+
+         Low       0.53      0.60      0.56       270
+        High       0.51      0.43      0.47       260
+
+    accuracy                           0.52       530
+   macro avg       0.52      0.52      0.52       530
+weighted avg       0.52      0.52      0.52       530
+
+
+Model: RandomForest
+              precision    recall  f1-score   support
+
+         Low       0.57      0.55      0.56       270
+        High       0.55      0.57      0.56       260
+
+    accuracy                           0.56       530
+   macro avg       0.56      0.56      0.56       530
+weighted avg       0.56      0.56      0.56       530
+
+
+Model: XGBoost
+              precision    recall  f1-score   support
+
+         Low       0.58      0.56      0.57       270
+        High       0.56      0.58      0.57       260
+
+    accuracy                           0.57       530
+   macro avg       0.57      0.57      0.57       530
+weighted avg       0.57      0.57      0.57       530
+
+TASK: primary_binary  |  FEATURES: Refined_V2_LowConfound
+------------------------------------------------------------------------
+
+Model: DummyBaseline
+              precision    recall  f1-score   support
+
+         Low       0.53      0.53      0.53       270
+        High       0.51      0.51      0.51       260
+
+    accuracy                           0.52       530
+   macro avg       0.52      0.52      0.52       530
+weighted avg       0.52      0.52      0.52       530
+
+
+Model: LogisticRegression
+              precision    recall  f1-score   support
+
+         Low       0.56      0.71      0.63       270
+        High       0.59      0.43      0.50       260
+
+    accuracy                           0.57       530
+   macro avg       0.57      0.57      0.56       530
+weighted avg       0.57      0.57      0.56       530
+
+
+Model: RandomForest
+              precision    recall  f1-score   support
+
+         Low       0.63      0.56      0.59       270
+        High       0.59      0.66      0.62       260
+
+    accuracy                           0.61       530
+   macro avg       0.61      0.61      0.61       530
+weighted avg       0.61      0.61      0.61       530
+
+
+Model: XGBoost
+              precision    recall  f1-score   support
+
+         Low       0.57      0.53      0.55       270
+        High       0.55      0.59      0.57       260
+
+    accuracy                           0.56       530
+   macro avg       0.56      0.56      0.56       530
+weighted avg       0.56      0.56      0.56       530
+
+TASK: suburbs_3class_diag  |  FEATURES: Diag_V3_NoCoords
+------------------------------------------------------------------------
+
+Model: DummyBaseline
+              precision    recall  f1-score   support
+
+         Low       0.21      0.19      0.20        68
+      Medium       0.40      0.37      0.38       103
+        High       0.47      0.52      0.50       136
+
+    accuracy                           0.40       307
+   macro avg       0.36      0.36      0.36       307
+weighted avg       0.39      0.40      0.39       307
+
+
+Model: LogisticRegression
+              precision    recall  f1-score   support
+
+         Low       0.14      0.29      0.19        68
+      Medium       0.43      0.31      0.36       103
+        High       0.41      0.26      0.32       136
+
+    accuracy                           0.29       307
+   macro avg       0.32      0.29      0.29       307
+weighted avg       0.36      0.29      0.30       307
+
+
+Model: RandomForest
+              precision    recall  f1-score   support
+
+         Low       0.29      0.22      0.25        68
+      Medium       0.44      0.63      0.52       103
+        High       0.49      0.38      0.43       136
+
+    accuracy                           0.43       307
+   macro avg       0.41      0.41      0.40       307
+weighted avg       0.43      0.43      0.42       307
+
+
+Model: XGBoost
+              precision    recall  f1-score   support
+
+         Low       0.26      0.15      0.19        68
+      Medium       0.44      0.50      0.47       103
+        High       0.44      0.50      0.47       136
+
+    accuracy                           0.42       307
+   macro avg       0.38      0.38      0.38       307
+weighted avg       0.40      0.42      0.41       307
+
+TASK: suburbs_3class_diag  |  FEATURES: Refined_V1_Dedup
+------------------------------------------------------------------------
+
+Model: DummyBaseline
+              precision    recall  f1-score   support
+
+         Low       0.21      0.19      0.20        68
+      Medium       0.40      0.37      0.38       103
+        High       0.47      0.52      0.50       136
+
+    accuracy                           0.40       307
+   macro avg       0.36      0.36      0.36       307
+weighted avg       0.39      0.40      0.39       307
+
+
+Model: LogisticRegression
+              precision    recall  f1-score   support
+
+         Low       0.29      0.46      0.36        68
+      Medium       0.38      0.35      0.37       103
+        High       0.45      0.35      0.40       136
+
+    accuracy                           0.37       307
+   macro avg       0.37      0.39      0.37       307
+weighted avg       0.39      0.37      0.38       307
+
+
+Model: RandomForest
+              precision    recall  f1-score   support
+
+         Low       0.33      0.32      0.33        68
+      Medium       0.45      0.53      0.49       103
+        High       0.51      0.45      0.48       136
+
+    accuracy                           0.45       307
+   macro avg       0.43      0.44      0.43       307
+weighted avg       0.45      0.45      0.45       307
+
+
+Model: XGBoost
+              precision    recall  f1-score   support
+
+         Low       0.29      0.21      0.24        68
+      Medium       0.50      0.52      0.51       103
+        High       0.49      0.54      0.52       136
+
+    accuracy                           0.46       307
+   macro avg       0.43      0.42      0.42       307
+weighted avg       0.45      0.46      0.45       307
+
+TASK: suburbs_3class_diag  |  FEATURES: Refined_V2_LowConfound
+------------------------------------------------------------------------
+
+Model: DummyBaseline
+              precision    recall  f1-score   support
+
+         Low       0.21      0.19      0.20        68
+      Medium       0.40      0.37      0.38       103
+        High       0.47      0.52      0.50       136
+
+    accuracy                           0.40       307
+   macro avg       0.36      0.36      0.36       307
+weighted avg       0.39      0.40      0.39       307
+
+
+Model: LogisticRegression
+              precision    recall  f1-score   support
+
+         Low       0.25      0.43      0.31        68
+      Medium       0.39      0.20      0.27       103
+        High       0.49      0.49      0.49       136
+
+    accuracy                           0.38       307
+   macro avg       0.37      0.37      0.36       307
+weighted avg       0.40      0.38      0.37       307
+
+
+Model: RandomForest
+              precision    recall  f1-score   support
+
+         Low       0.35      0.29      0.32        68
+      Medium       0.45      0.56      0.50       103
+        High       0.52      0.46      0.49       136
+
+    accuracy                           0.46       307
+   macro avg       0.44      0.44      0.44       307
+weighted avg       0.46      0.46      0.46       307
+
+
+Model: XGBoost
+              precision    recall  f1-score   support
+
+         Low       0.42      0.21      0.28        68
+      Medium       0.51      0.49      0.50       103
+        High       0.51      0.66      0.58       136
+
+    accuracy                           0.50       307
+   macro avg       0.48      0.45      0.45       307
+weighted avg       0.49      0.50      0.48       307

@@ -1,0 +1,132 @@
+{
+  "projection": {
+    "type": "WGS84 local tangent plane (equirectangular with exact meridional/prime-vertical radii)",
+    "origin_lat": 13.0827,
+    "origin_lon": 80.2707,
+    "m_per_deg_lat": 110631.191,
+    "m_per_deg_lon": 108448.723,
+    "spatial_block_size_m": 3000.0
+  },
+  "target_candidates": {
+    "vuln_3class": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "vuln_binary": [
+      "Low",
+      "High"
+    ],
+    "vuln_4class": [
+      "Low",
+      "Medium",
+      "High",
+      "Very High"
+    ]
+  },
+  "validation_groups": [
+    "spatial_block_3km",
+    "admin_area",
+    "source_dataset"
+  ],
+  "feature_groups": {
+    "core_geo": [
+      "latitude",
+      "longitude",
+      "x_km",
+      "y_km"
+    ],
+    "historical_2005_extent": [
+      "in_flood_2005",
+      "dist_to_flood_2005_m",
+      "nearest_flood_2005_poly_area_km2",
+      "flood_2005_area_500m_pct",
+      "flood_2005_area_1000m_pct",
+      "flood_2005_area_2000m_pct"
+    ],
+    "historical_2005_hotspots": [
+      "dist_to_hotspot_2005_m",
+      "hotspot_2005_count_500m",
+      "hotspot_2005_count_1000m",
+      "hotspot_2005_within_5km",
+      "hotspot_2005_idw_depth_k3"
+    ],
+    "same_event_2015_extent_CAUTION": [
+      "in_flood_2015",
+      "dist_to_flood_2015_m",
+      "nearest_flood_2015_poly_area_km2",
+      "flood_2015_area_500m_pct",
+      "flood_2015_area_1000m_pct"
+    ]
+  },
+  "recommended_feature_sets_for_stage3": {
+    "set_A_strict_pre_event": [
+      "latitude",
+      "longitude",
+      "x_km",
+      "y_km",
+      "in_flood_2005",
+      "dist_to_flood_2005_m",
+      "nearest_flood_2005_poly_area_km2",
+      "flood_2005_area_500m_pct",
+      "flood_2005_area_1000m_pct",
+      "flood_2005_area_2000m_pct",
+      "dist_to_hotspot_2005_m",
+      "hotspot_2005_count_500m",
+      "hotspot_2005_count_1000m",
+      "hotspot_2005_within_5km",
+      "hotspot_2005_idw_depth_k3"
+    ],
+    "set_B_with_2015_extent_ablation": [
+      "latitude",
+      "longitude",
+      "x_km",
+      "y_km",
+      "in_flood_2005",
+      "dist_to_flood_2005_m",
+      "nearest_flood_2005_poly_area_km2",
+      "flood_2005_area_500m_pct",
+      "flood_2005_area_1000m_pct",
+      "flood_2005_area_2000m_pct",
+      "dist_to_hotspot_2005_m",
+      "hotspot_2005_count_500m",
+      "hotspot_2005_count_1000m",
+      "hotspot_2005_within_5km",
+      "hotspot_2005_idw_depth_k3",
+      "in_flood_2015",
+      "dist_to_flood_2015_m",
+      "nearest_flood_2015_poly_area_km2",
+      "flood_2015_area_500m_pct",
+      "flood_2015_area_1000m_pct"
+    ]
+  },
+  "excluded_leakage_columns": [
+    "inundation_level (GCC 2015: 1:1 with target)",
+    "inundation_ft (GCC 2015: 1:1 with target)",
+    "vhvul_ab5f, hvul_3to5f, mvul_2to3f, lvul_less2 (GCC 2015: binary flags of target)",
+    "inundation text (Kancheepuram 2015: describes target depth)",
+    "hotspots_gcc_nem2020 (future 2020 event \u2014 temporal leakage if used for 2015 labels)",
+    "source_dataset / is_gcc_core (encodes municipality label-scale bias; DO NOT feed directly to model!)"
+  ],
+  "unavailable_features_not_fabricated": [
+    "elevation_m (no DEM uploaded)",
+    "slope_deg (no DEM uploaded)",
+    "dist_to_water_body_m (no rivers/lakes layer uploaded)",
+    "dist_to_drainage_m / drain_capacity (no stormwater drain layer uploaded)",
+    "land_use / impervious_surface_pct (no land-cover layer uploaded)",
+    "hourly_rainfall_1h_3h_6h (no continuous hourly rain series uploaded)",
+    "water_level_m (no river/canal gauge time series uploaded)"
+  ],
+  "nem2020_reference_summary": {
+    "total_points": 53,
+    "within_500m_of_2015_hotspot": 26,
+    "within_1000m_of_2015_hotspot": 43,
+    "median_dist_to_2015_hotspot_m": 517.6
+  },
+  "missing_values_in_output": {
+    "vuln_binary": 115,
+    "hotspot_2005_idw_depth_k3": 185
+  },
+  "spatial_blocks_count": 177,
+  "rows": 658
+}

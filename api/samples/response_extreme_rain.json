@@ -1,0 +1,53 @@
+{
+  "location": {
+    "latitude": 13.0213,
+    "longitude": 80.2231
+  },
+  "susceptibility": {
+    "predicted_class": "High",
+    "relative_score_high": 0.9018,
+    "model_name": "RandomForest",
+    "feature_set": "Refined_V2_LowConfound",
+    "feature_count": 7,
+    "is_calibrated_probability": false,
+    "note": "Uncalibrated relative severity score (Low vs High) among reported Chennai flood hotspots \u2014 NOT a real-world probability of flooding."
+  },
+  "rainfall": {
+    "rainfall_24h_mm": 639.0,
+    "rainfall_severity": "High",
+    "imd_sub_category": "Extremely Heavy Rain (>=204.5 mm)",
+    "rule_basis": "639.0 mm/24h meets/exceeds 64.5 mm (IMD Heavy Rain; ~srg_rain rainy-day p95).",
+    "extreme_advisory": "Extreme rainfall event (>=204.5 mm/24h): severe urban waterlogging possible regardless of historical hotspot tier.",
+    "is_ml_prediction": false
+  },
+  "overall_risk": {
+    "overall_risk": "High",
+    "method": "transparent_rule_matrix",
+    "disclaimer": "Overall risk combines ML-predicted static location susceptibility with rule-based 24-hour rainfall severity. It is NOT a calibrated real-world probability of flooding."
+  },
+  "contributing_factors": [
+    "Distance to nearest 2005 mapped flood extent: 926 m.",
+    "0.3% of the area within a 1 km radius was mapped as flooded in 2005.",
+    "Nearest 2005 flood polygon covers 0.085 km\u00b2.",
+    "Nearby 2005 surveyed flood depth (IDW k=3 within 5 km): 4.38 units.",
+    "Rainfall rule: 639.0 mm/24h meets/exceeds 64.5 mm (IMD Heavy Rain; ~srg_rain rainy-day p95).",
+    "Extreme rainfall event (>=204.5 mm/24h): severe urban waterlogging possible regardless of historical hotspot tier."
+  ],
+  "computed_features": {
+    "latitude": 13.0213,
+    "longitude": 80.2231,
+    "in_flood_2005": 0.0,
+    "dist_to_flood_2005_m": 926.24,
+    "nearest_flood_2005_poly_area_km2": 0.0851,
+    "flood_2005_area_1000m_pct": 0.31,
+    "hotspot_2005_idw_depth_k3": 4.38
+  },
+  "feature_source": "backend_derived_2005_reference_layers",
+  "data_quality_notes": [],
+  "limitations": [
+    "Predicts relative historical severity (Low vs High) among reported hotspot locations. Does NOT confirm unrecorded locations are safe.",
+    "Modest spatial validation performance (~61% accuracy, 0.658 High recall, 0.600 PR-AUC on primary 530 rows; ~66% accuracy, 0.687 ROC-AUC on GCC-only 326 rows); Fold 5 showed lower precision (0.355).",
+    "Missing physical features: DEM elevation, slope, drainage network capacity, waterways, land use, and continuous hourly rainfall.",
+    "Prototype system for relative susceptibility and rainfall severity assessment \u2014 NOT a validated real-time flood forecasting or emergency warning system."
+  ]
+}

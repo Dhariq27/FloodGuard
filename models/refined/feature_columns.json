@@ -1,0 +1,9 @@
+[
+  "latitude",
+  "longitude",
+  "in_flood_2005",
+  "dist_to_flood_2005_m",
+  "nearest_flood_2005_poly_area_km2",
+  "flood_2005_area_1000m_pct",
+  "hotspot_2005_idw_depth_k3"
+]

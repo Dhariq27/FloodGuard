@@ -1,0 +1,255 @@
+{
+  "layer_name": "FloodGuard Rainfall Severity Layer (Rule/Percentile-Based, Non-ML)",
+  "units": "mm per 24 hours",
+  "thresholds_mm_24h": {
+    "Low": {
+      "min": 0.0,
+      "max_exclusive": 25.0
+    },
+    "Medium": {
+      "min": 25.0,
+      "max_exclusive": 64.5
+    },
+    "High": {
+      "min": 64.5,
+      "max_exclusive": null
+    }
+  },
+  "high_sub_tiers_imd_mm_24h": {
+    "Heavy": [
+      64.5,
+      115.5
+    ],
+    "Very Heavy": [
+      115.6,
+      204.4
+    ],
+    "Extremely Heavy": [
+      204.5,
+      null
+    ]
+  },
+  "risk_combination_matrix": {
+    "Low_susceptibility": {
+      "Low_rain": "Low",
+      "Medium_rain": "Low",
+      "High_rain": "Medium"
+    },
+    "Medium_susceptibility": {
+      "Low_rain": "Low",
+      "Medium_rain": "Medium",
+      "High_rain": "High"
+    },
+    "High_susceptibility": {
+      "Low_rain": "Medium",
+      "Medium_rain": "High",
+      "High_rain": "High"
+    }
+  },
+  "source_comparisons": [
+    {
+      "source": "srg_rain (all years, 1975-2026)",
+      "notes": "Primary empirical baseline (42 yrs, missing 1977-1983, 1986, 2020, 2022; no lat/lon; renamed stations across eras).",
+      "n_valid_obs": 662897,
+      "zero_rain_pct": 79.01,
+      "n_wet_gt_0mm": 139164,
+      "n_rainy_ge_2_5mm": 108188,
+      "max_mm": 494.2,
+      "percentiles_all_days_mm": {
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 8.4,
+        "p95": 20.1,
+        "p99": 60.0,
+        "p99.9": 145.23
+      },
+      "percentiles_wet_days_mm": {
+        "p25": 3.0,
+        "p50": 7.8,
+        "p75": 19.47,
+        "p90": 40.0,
+        "p95": 58.4,
+        "p99": 111.0
+      },
+      "percentiles_rainy_days_mm": {
+        "p25": 5.79,
+        "p50": 11.4,
+        "p75": 25.0,
+        "p90": 46.6,
+        "p95": 66.0,
+        "p99": 123.0
+      },
+      "imd_category_counts": {
+        "dry_lt_2.5": 554709,
+        "light_2.5_to_15.5": 65664,
+        "moderate_15.6_to_64.4": 36855,
+        "heavy_64.5_to_115.5": 4396,
+        "very_heavy_115.6_to_204.4": 1082,
+        "extremely_heavy_ge_204.5": 191
+      },
+      "floodguard_3tier_counts_all_days": {
+        "Low": 635810,
+        "Medium": 21418,
+        "High": 5669
+      },
+      "floodguard_3tier_pct_rainy_days": {
+        "Low": 75.0,
+        "Medium": 19.8,
+        "High": 5.2
+      }
+    },
+    {
+      "source": "srg_rain (post-2000)",
+      "notes": "Stability check on modern decades; confirms p75=25.0 mm and p95=65.0 mm on rainy days.",
+      "n_valid_obs": 423054,
+      "zero_rain_pct": 79.8,
+      "n_wet_gt_0mm": 85469,
+      "n_rainy_ge_2_5mm": 66940,
+      "max_mm": 494.2,
+      "percentiles_all_days_mm": {
+        "p50": 0.0,
+        "p75": 0.0,
+        "p90": 8.0,
+        "p95": 20.0,
+        "p99": 58.6,
+        "p99.9": 139.69
+      },
+      "percentiles_wet_days_mm": {
+        "p25": 3.0,
+        "p50": 8.0,
+        "p75": 20.0,
+        "p90": 40.5,
+        "p95": 58.2,
+        "p99": 109.23
+      },
+      "percentiles_rainy_days_mm": {
+        "p25": 5.99,
+        "p50": 11.81,
+        "p75": 25.0,
+        "p90": 46.4,
+        "p95": 65.0,
+        "p99": 120.0
+      },
+      "imd_category_counts": {
+        "dry_lt_2.5": 356114,
+        "light_2.5_to_15.5": 40199,
+        "moderate_15.6_to_64.4": 23302,
+        "heavy_64.5_to_115.5": 2697,
+        "very_heavy_115.6_to_204.4": 639,
+        "extremely_heavy_ge_204.5": 103
+      },
+      "floodguard_3tier_counts_all_days": {
+        "Low": 406055,
+        "Medium": 13560,
+        "High": 3439
+      },
+      "floodguard_3tier_pct_rainy_days": {
+        "Low": 74.6,
+        "Medium": 20.3,
+        "High": 5.1
+      }
+    },
+    {
+      "source": "gcc_rain_gauge_panel (Aug 2021 - Dec 2023)",
+      "notes": "Urban GCC automatic gauges (30 stations); 49.5% missing overall (100% null in 2020). Higher extremes incl. 639.0 mm (Cyclone Michaung, 2023-12-04).",
+      "n_valid_obs": 17208,
+      "zero_rain_pct": 69.1,
+      "n_wet_gt_0mm": 5318,
+      "n_rainy_ge_2_5mm": 3439,
+      "max_mm": 639.0,
+      "percentiles_all_days_mm": {
+        "p50": 0.0,
+        "p75": 0.8,
+        "p90": 13.8,
+        "p95": 29.4,
+        "p99": 86.7,
+        "p99.9": 182.7
+      },
+      "percentiles_wet_days_mm": {
+        "p25": 1.2,
+        "p50": 5.7,
+        "p75": 19.2,
+        "p90": 43.5,
+        "p95": 66.52,
+        "p99": 132.6
+      },
+      "percentiles_rainy_days_mm": {
+        "p25": 6.0,
+        "p50": 13.8,
+        "p75": 29.4,
+        "p90": 57.0,
+        "p95": 86.73,
+        "p99": 151.99
+      },
+      "imd_category_counts": {
+        "dry_lt_2.5": 13769,
+        "light_2.5_to_15.5": 1861,
+        "moderate_15.6_to_64.4": 1298,
+        "heavy_64.5_to_115.5": 201,
+        "very_heavy_115.6_to_204.4": 64,
+        "extremely_heavy_ge_204.5": 15
+      },
+      "floodguard_3tier_counts_all_days": {
+        "Low": 16172,
+        "Medium": 756,
+        "High": 280
+      },
+      "floodguard_3tier_pct_rainy_days": {
+        "Low": 69.9,
+        "Medium": 22.0,
+        "High": 8.1
+      }
+    },
+    {
+      "source": "POWER_Point_Daily (MERRA-2, Nov 2020 - Dec 2023)",
+      "notes": "Coarse 0.5 x 0.625 deg grid cell average; exhibits drizzle bias (only 19.7% zero-rain days) and peak smoothing (max 141.1 mm). NOT used for urban gauge thresholds.",
+      "n_valid_obs": 1156,
+      "zero_rain_pct": 19.72,
+      "n_wet_gt_0mm": 928,
+      "n_rainy_ge_2_5mm": 395,
+      "max_mm": 141.1,
+      "percentiles_all_days_mm": {
+        "p50": 0.62,
+        "p75": 4.5,
+        "p90": 12.48,
+        "p95": 21.12,
+        "p99": 58.85,
+        "p99.9": 117.39
+      },
+      "percentiles_wet_days_mm": {
+        "p25": 0.19,
+        "p50": 1.62,
+        "p75": 6.15,
+        "p90": 15.15,
+        "p95": 24.65,
+        "p99": 62.34
+      },
+      "percentiles_rainy_days_mm": {
+        "p25": 4.31,
+        "p50": 7.47,
+        "p75": 14.45,
+        "p90": 27.59,
+        "p95": 42.13,
+        "p99": 74.44
+      },
+      "imd_category_counts": {
+        "dry_lt_2.5": 761,
+        "light_2.5_to_15.5": 307,
+        "moderate_15.6_to_64.4": 80,
+        "heavy_64.5_to_115.5": 6,
+        "very_heavy_115.6_to_204.4": 2,
+        "extremely_heavy_ge_204.5": 0
+      },
+      "floodguard_3tier_counts_all_days": {
+        "Low": 1110,
+        "Medium": 38,
+        "High": 8
+      },
+      "floodguard_3tier_pct_rainy_days": {
+        "Low": 88.4,
+        "Medium": 9.6,
+        "High": 2.0
+      }
+    }
+  ]
+}

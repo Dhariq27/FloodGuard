@@ -1,0 +1,102 @@
+{
+  "stage": "Stage 3 Refinement (separate from original models/)",
+  "selected_model_name": "RandomForest",
+  "selected_task": "primary_binary",
+  "selected_feature_set": "Refined_V2_LowConfound",
+  "feature_count": 7,
+  "n_training_rows": 530,
+  "class_labels": {
+    "0": "Low",
+    "1": "High"
+  },
+  "class_counts": {
+    "Low": 270,
+    "High": 260
+  },
+  "final_tuned_hyperparameters": {
+    "clf__max_depth": 8,
+    "clf__min_samples_leaf": 3
+  },
+  "oof_metrics": {
+    "accuracy": 0.6075,
+    "precision_high_or_macro": 0.5897,
+    "recall_high_or_macro": 0.6577,
+    "f1_high_or_macro": 0.6218,
+    "pr_auc": 0.5998,
+    "roc_auc": 0.6195,
+    "confusion_matrix": [
+      [
+        151,
+        119
+      ],
+      [
+        89,
+        171
+      ]
+    ],
+    "classification_report": {
+      "Low": {
+        "precision": 0.6291666666666667,
+        "recall": 0.5592592592592592,
+        "f1-score": 0.592156862745098,
+        "support": 270.0
+      },
+      "High": {
+        "precision": 0.5896551724137931,
+        "recall": 0.6576923076923077,
+        "f1-score": 0.6218181818181818,
+        "support": 260.0
+      },
+      "accuracy": 0.6075471698113207,
+      "macro avg": {
+        "precision": 0.6094109195402299,
+        "recall": 0.6084757834757835,
+        "f1-score": 0.6069875222816399,
+        "support": 530.0
+      },
+      "weighted avg": {
+        "precision": 0.6097836694860116,
+        "recall": 0.6075471698113207,
+        "f1-score": 0.6067076985167995,
+        "support": 530.0
+      }
+    },
+    "fold_pr_auc_std": 0.104,
+    "fold_f1_std": 0.0983,
+    "score_corr_with_is_gcc_core": -0.2535,
+    "fold_best_params": [
+      {
+        "clf__max_depth": 8,
+        "clf__min_samples_leaf": 3
+      },
+      {
+        "clf__max_depth": 8,
+        "clf__min_samples_leaf": 3
+      },
+      {
+        "clf__max_depth": 8,
+        "clf__min_samples_leaf": 6
+      },
+      {
+        "clf__max_depth": 8,
+        "clf__min_samples_leaf": 3
+      },
+      {
+        "clf__max_depth": 8,
+        "clf__min_samples_leaf": 6
+      }
+    ]
+  },
+  "score_corr_with_is_gcc_core": -0.2535,
+  "validation_strategy": "5-fold outer / 3-fold inner nested StratifiedGroupKFold on spatial_block_3km",
+  "calibration_status": "NOT calibrated \u2014 outputs are relative severity scores among reported flood hotspots, NOT real-world probabilities of flooding.",
+  "scope_warning": "Predicts relative historical severity (Low vs High) among reported hotspot locations. Does NOT confirm unrecorded locations are safe.",
+  "nem2020_future_check": {
+    "n_nem2020_hotspots": 53,
+    "predicted_high_count": 11,
+    "predicted_low_count": 42,
+    "predicted_high_pct": 20.8,
+    "median_score_high": 0.3267,
+    "mean_score_high": 0.3948
+  }
+}

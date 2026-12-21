@@ -1,0 +1,32 @@
+{
+  "project": "FloodGuard ML (Hybrid Option 1)",
+  "selected_model_name": "LogisticRegression",
+  "selected_task": "primary_binary",
+  "selected_feature_set": "Set_A_pre_event",
+  "n_training_rows": 530,
+  "class_labels": {
+    "0": "Low",
+    "1": "High"
+  },
+  "class_counts": {
+    "Low": 270,
+    "High": 260
+  },
+  "final_tuned_hyperparameters": {
+    "clf__C": 5.0
+  },
+  "validation_strategy": "5-fold outer / 3-fold inner nested StratifiedGroupKFold on spatial_block_3km",
+  "selection_criterion": "Highest out-of-fold PR-AUC on primary_binary Set_A_pre_event (tie-break: F1 High, Recall High)",
+  "calibration_status": "NOT calibrated \u2014 model outputs are relative susceptibility scores among reported flood hotspots, NOT real-world probabilities of flooding.",
+  "scope_warning": "Predicts relative historical severity (Low vs High) among flood-prone hotspot locations. Does NOT confirm that unrecorded locations are safe from flooding.",
+  "feature_count": 15,
+  "nem2020_future_check": {
+    "n_nem2020_hotspots": 53,
+    "predicted_high_count": 37,
+    "predicted_low_count": 16,
+    "predicted_high_pct": 69.8,
+    "median_score_high": 0.6057,
+    "mean_score_high": 0.584,
+    "interpretation": "Independent future-event sanity check (5 years after 2015). Presence-only hotspots have no true Low/High labels, so we report only the score distribution \u2014 not accuracy."
+  }
+}

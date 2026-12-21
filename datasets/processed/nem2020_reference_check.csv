@@ -1,0 +1,54 @@
+record_id,name_clean,latitude,longitude,nearest_2015_id,nearest_2015_vuln_3class,nearest_2015_dist_m
+nem2020_1,Jothi Nagar,13.1801,80.2989,tir2015_41,High,119.5
+nem2020_2,Rajaji Nagar,13.173,80.2924,tir2015_38,High,43.5
+nem2020_3,Thirumalai Nagar,13.1714,80.2137,tir2015_76,Medium,760.0
+nem2020_4,Siva Ganapathi Nagar,13.1388,80.2148,tir2015_163,Medium,914.1
+nem2020_5,Parimalam Nagar,13.1404,80.2082,gcc2015_80,Low,1024.6
+nem2020_6,Karukku Main Road,13.1171,80.1706,gcc2015_50,Low,457.2
+nem2020_7,"TVS nagar east, Balaji nagar",13.1139,80.1897,gcc2015_242,Low,806.8
+nem2020_8,Ayyappa Nagar,13.1284,80.1991,gcc2015_184,Low,472.4
+nem2020_9,Balaji nagar,13.1148,80.1913,gcc2015_242,Low,686.0
+nem2020_10,Jaswant nagar,13.0863,80.1634,gcc2015_72,Low,1155.1
+nem2020_11,Vellalar nagar,13.0866,80.1762,tir2015_30,High,1129.8
+nem2020_12,Parikuppam main road,13.0815,80.1878,gcc2015_243,Low,597.8
+nem2020_13,MTH Road Near Villivakkam Police Station,13.1039,80.2061,gcc2015_149,High,786.9
+nem2020_14,Dr Alagappa Road,13.0817,80.2544,gcc2015_31,Low,754.2
+nem2020_15,Sundaram Lane,13.0874,80.2518,gcc2015_49,Low,720.8
+nem2020_16,Nagendhran Street,13.0609,80.1712,gcc2015_65,Low,336.2
+nem2020_17,Chettiyar Agaram Main road,13.0437,80.146,gcc2015_38,Low,1034.1
+nem2020_18,Ram nagar 1st street,12.9663,80.2112,gcc2015_100,Low,362.9
+nem2020_19,Ram nagar 2nd street,12.9668,80.2112,gcc2015_100,Low,318.9
+nem2020_20,Ram nagar 3rd street,12.9673,80.2113,gcc2015_100,Low,271.1
+nem2020_21,Ram nagar 5th street,12.9683,80.2112,gcc2015_100,Low,220.1
+nem2020_22,Ram nagar 7th street,12.9694,80.2113,gcc2015_100,Low,200.2
+nem2020_23,Ram nagar 8th street,12.97,80.2113,gcc2015_100,Low,224.4
+nem2020_24,Sivaprakasam Nagar 1st street,12.9727,80.2066,gcc2015_320,Low,440.2
+nem2020_25,Balaji nagar 24th street,12.9742,80.2054,gcc2015_320,Low,282.2
+nem2020_26,Annai therasa Nagar 7th street,12.9709,80.2035,gcc2015_320,Low,362.1
+nem2020_27,Annai Therasa NagAR 4TH STREET,12.9688,80.2051,gcc2015_320,Low,637.2
+nem2020_28,Annai therasa nagar 14th street,12.9723,80.2046,gcc2015_320,Low,278.9
+nem2020_29,Sivasubramanian street,12.9706,80.208,gcc2015_100,Low,580.7
+nem2020_30,Sivaprakasam nagar 1st street,12.9709,80.2068,gcc2015_320,Low,559.9
+nem2020_31,Ramalingam nagar main road,12.9659,80.2103,gcc2015_100,Low,458.1
+nem2020_32,Jaya nagar,12.9745,80.2021,gcc2015_320,Low,87.9
+nem2020_33,Division office Ward 183,12.9741,80.259,gcc2015_321,Low,54.2
+nem2020_34,Saraswathi street,12.9655,80.1955,gcc2015_322,Low,411.6
+nem2020_35,Infront of Maharasthra bank Neelankarai,12.948,80.2544,gcc2015_315,Low,303.6
+nem2020_36,Ellaiamman koil 4th street,12.9483,80.2504,gcc2015_105,Low,34.4
+nem2020_37,Mahatma Gandhi 2nd main road,12.9376,80.2466,gcc2015_317,Low,547.7
+nem2020_38,Karpaga Vinayaga nagar 3rd street,12.9377,80.2469,gcc2015_317,Low,519.2
+nem2020_39,Karpaga Vinayaga nagar 4th street,12.9377,80.2478,gcc2015_317,Low,426.3
+nem2020_40,Karpaga Vinayaga nagar 5th street,12.9376,80.2481,gcc2015_317,Low,391.9
+nem2020_41,Karpaga Vinayaga nagar 7th street,12.9375,80.2486,gcc2015_317,Low,337.2
+nem2020_42,Karpaga Vinayaga nagar 10th street,12.9365,80.2478,gcc2015_317,Low,401.4
+nem2020_43,Balaji nagar,12.9359,80.2404,gcc2015_107,High,692.6
+nem2020_44,Bharathiyar nagar,12.9373,80.2397,gcc2015_107,High,526.7
+nem2020_45,Saraswathi nagar 4th cross street,12.9318,80.2307,gcc2015_107,High,1156.8
+nem2020_46,ECR Road Philominal School,12.9194,80.2514,gcc2015_317,Low,1880.8
+nem2020_47,Ramalinga nagar,12.9323,80.2492,gcc2015_317,Low,517.6
+nem2020_48,Annai fathima school,12.9108,80.2291,gcc2015_108,Low,492.3
+nem2020_49,Classic farms avenue 1st street,12.8964,80.215,kan2015_56,Medium,985.2
+nem2020_50,Ponniyamman koil,12.8832,80.2286,gcc2015_108,Low,2597.8
+nem2020_51,Thiruvalluvar nagar,12.8758,80.2307,gcc2015_108,Low,3407.5
+nem2020_52,Jawahar nagar 6th 7th street,12.8628,80.2137,kan2015_59,Medium,2437.9
+nem2020_53,Nookampalayam Main road,12.8795,80.2107,kan2015_58,Low,1713.6

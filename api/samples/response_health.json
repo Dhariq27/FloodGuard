@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "model_loaded": true,
+  "rainfall_config_loaded": true,
+  "reference_layers_loaded": true,
+  "model_name": "RandomForest",
+  "feature_set": "Refined_V2_LowConfound",
+  "feature_count": 7,
+  "error": null
+}

@@ -1,0 +1,9 @@
+id,sl,name,name_municipality,details,vulnerability,name_region,latitude,longitude,exclusion_reason
+44,44,Thiruvottiyur,"Greater Chennai Corporation,                   Zone - 1",Valluvar Nagar,High,Kathivakkam,12.500575,78.558277,geocoding_error_outside_region
+81,81,Ponneri,Sholavaram,Nallur,Low,Nallur,9.674532,80.029444,geocoding_error_outside_region
+82,82,Ponneri,Sholavaram,Ambal Nagar Nallur,Low,Nallur,9.667802,80.039662,geocoding_error_outside_region
+116,116,Ponneri,Ponneri,Ponneri II,Medium,Ponneri,11.400365,79.240823,geocoding_error_outside_region
+156,156,Pallipet,Pallipet,Sanakuppam,Low,Vengatarajakuppam,13.313397,79.395466,outside_metro_bbox_western_tiruvallur_pallipet
+157,157,Pallipet,Pallipet,Sangeethakuppam,Low,Vengatarajakuppam,13.337009,79.445073,outside_metro_bbox_western_tiruvallur_pallipet
+158,158,Pallipet,Pallipet,Samanthavada,Low,Nedium,13.337009,79.445073,outside_metro_bbox_western_tiruvallur_pallipet
+159,159,Pallipet,Pallipet,Nedium,Low,Nedium,13.337009,79.445073,outside_metro_bbox_western_tiruvallur_pallipet
